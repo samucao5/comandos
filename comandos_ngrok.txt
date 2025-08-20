@@ -1,0 +1,23 @@
+para iniciar o ngrok
+./ngrok
+
+para usar o authtoken so entrar no site
+https://dashboard.ngrok.com/get-started/your-authtoken
+
+e usar o comando:
+.\ngrok config add-authtoken 30mHUhUXItr42GywIJpOjv1sTCN_3Go2pFrgchiEN4ELMXh7K
+
+cmd:
+cd endereço do arquivo
+ex:
+cd C:\xampp\htdocs\PHP\aquarius\Aquarius-calcados-VR-main\Php_aquarius_calcados\login_de_usuario\login_com_facebook\php -S localhost:8000
+
+obs: tem que colocar o .\ pois estamos no windows
+ngrok:
+para usar devemos colocar este comando:
+.\ngrok http 80
+
+no navegador:
+http://localhost:8000/nome_do_arquivo.php
+ex:
+http://localhost:8000/login_facebook.php

@@ -1,0 +1,78 @@
+Iniciar repositório local
+ex: git init
+Inicia um repo Git na pasta atual.
+
+repositorio:
+https://github.com/programpedropaulo/Aquarius-calcados-VR.git
+
+Adicionar repositório remoto
+ex: git remote add origin https://github.com/seu-usuario/seu-repo.git
+Adiciona o repositório remoto chamado origin.
+
+Alterar URL do remoto
+ex: git remote set-url origin https://github.com/seu-usuario/seu-repo.git
+Muda a URL do remoto origin para o novo link.
+
+Ver repositórios remotos
+ex: git remote -v
+Lista os remotos configurados, mostra URL de fetch e push.
+
+Buscar atualizações do remoto
+ex: git fetch origin
+Baixa as informações e atualizações do remoto, sem mudar seu código local.
+
+Listar branches remotas
+ex: git branch -r
+Mostra as branches que existem no remoto.
+
+Criar e trocar para branch remota
+para criar:
+ex: git checkout -b desenvolvimento-samuel origin/desenvolvimento-samuel
+Cria branch local desenvolvimento-samuel baseada na remota e troca pra ela.
+
+para trocar:
+ex: git checkout desenvolvimento-samuel
+Muda para a branch local chamada desenvolvimento-samuel.
+
+Listar branches locais
+ex: git branch
+Mostra todas as branches que você tem localmente.
+
+Adicionar todos os arquivos modificados, novos e deletados
+ex: git add .
+Prepara todos os arquivos para commit.
+
+Adicionar modificados e deletados (sem novos arquivos)
+ex: git add -u
+Adiciona modificações e deleções para o commit, mas ignora arquivos novos não rastreados.
+
+Criar commit com mensagem
+ex: git commit -m "Remodelação do código"
+Salva as mudanças staged com uma mensagem.
+
+Enviar commit para remoto
+ex: git push origin desenvolvimento-samuel
+Envia os commits da branch local para o remoto.
+
+Enviar commit e definir upstream (rastrear remoto)
+ex: git push -u origin desenvolvimento-samuel
+Faz o push e conecta sua branch local para rastrear o remoto, facilitando pushes futuros.
+
+Puxar alterações do remoto com rebase:
+ex: git pull origin desenvolvimento-samuel --rebase
+Atualiza sua branch local aplicando seus commits em cima do que veio do remoto.
+
+Continuar rebase após resolver conflitos
+ex: git rebase --continue
+Seguir com o rebase após corrigir conflitos.
+
+Listar branches remotas (com hash dos commits)
+ex: git ls-remote --heads origin
+Mostra as branches remotas do repo origin e o hash do último commit.
+
+Forçar push (sobrescreve remoto)
+ex: git push origin desenvolvimento-samuel --force
+Força o push ignorando divergências (cuidado, pode apagar trabalho remoto).
+
+
+
